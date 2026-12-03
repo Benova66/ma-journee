@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Ma Journée</string>
+    <string name="title_activity_main">Ma Journée</string>
+    <string name="package_name">fr.benova.majournee</string>
+    <string name="custom_url_scheme">fr.benova.majournee</string>
+</resources>
